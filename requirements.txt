@@ -1,0 +1,40 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+spacy>=3.7.0
+playwright>=1.40.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+websockets>=12.0
+soundfile>=0.12.0
+librosa>=0.10.0
+numpy>=1.24.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+cryptography>=41.0.0
+openai-whisper>=20231117
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Optional for LLM inference - uncomment as needed
+# llama-cpp-python>=0.2.0
+# ollama>=0.1.0
+# onnxruntime>=1.16.0
+
+# MiniWoB++ and VLM for policy model
+miniwob-plusplus>=0.1.0  # MiniWoB++ for web automation observations
+pillow>=10.0.0  # Image processing for screenshots
+
+# BrowserGym and OpenEnv for RL training environment
+browsergym>=0.1.0  # BrowserGym for web automation RL
+git+https://github.com/meta-pytorch/OpenEnv.git@pf5e968286e0d49cdc03fd904d48faff4b15a437  # OpenEnv from Git (specific commit)
+openenv-core==0.1.1  # OpenEnv core package
+gymnasium>=0.28.0  # Gym interface (required by BrowserGym)
+
+# Hugging Face Transformers and TRL for GRPO training
+transformers>=4.35.0  # Hugging Face Transformers (includes CLIP for vision)
+trl>=0.7.0  # Transformers Reinforcement Learning (includes GRPO trainer)
+accelerate>=0.24.0  # Hugging Face Accelerate for training
+peft>=0.6.0  # Parameter-Efficient Fine-Tuning (optional, for LoRA)
+bitsandbytes>=0.41.0  # For 8-bit training (optional)
+datasets>=2.14.0  # Hugging Face Datasets
+
